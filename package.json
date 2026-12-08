@@ -1,0 +1,30 @@
+{
+  "name": "yoonseul-net",
+  "version": "3.0.0",
+  "description": "yoonseul net - Rammerhead 기반 웹 프록시",
+  "main": "src/server.js",
+  "scripts": {
+    "build": "node src/build.js",
+    "start": "node src/build.js && node src/server.js"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "async-exit-hook": "^2.0.1",
+    "crypto-md5": "^1.0.0",
+    "dotenv-flow": "^3.2.0",
+    "http-proxy-agent": "^7.0.0",
+    "lru-cache": "^7.14.1",
+    "mime": "^2.5.2",
+    "node-fetch": "^2.7.0",
+    "psl": "^1.9.0",
+    "socksv5": "^0.0.6",
+    "sticky-session-custom": "^1.2.0",
+    "testcafe-hammerhead": "31.7.1",
+    "uglify-js": "^3.15.3",
+    "uuid": "^8.3.2",
+    "ws": "^8.2.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
